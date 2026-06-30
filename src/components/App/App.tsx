@@ -41,7 +41,7 @@ const App = () => {
 
       <SearchBar onSubmit={handleSearchSubmit} />
 
-      {error && <ErrorMessage />}
+      {error && <ErrorMessage message={error} />}
 
       {loading && <Loader />}
 
